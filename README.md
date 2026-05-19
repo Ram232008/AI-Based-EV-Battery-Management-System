@@ -70,4 +70,4 @@ The project successfully demonstrates an intelligent EV Battery Management Syste
 ---
 
 ## 👨‍💻 Author
-Charan
+Paina Venkata Ram Charan
